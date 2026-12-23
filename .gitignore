@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (keep secrets private!)
+.env
+.env.local
+server/.env
+client/.env
+client/.env.local
+
+# Build output
+client/dist/
+dist/
+*.apk
+
+# Local unrelated folder
+test.application/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "name": "pestpatrol",
+  "version": "1.0.0",
+  "description": "PestPatrol – Smart Home Pest Management System (Identify. Protect. Prevent.)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "node scripts/dev.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "cap:sync": "npm run build --prefix client && npx --prefix client cap sync android",
+    "build:apk": "powershell -ExecutionPolicy Bypass -File scripts/build-apk-local.ps1",
+    "start": "npm run start --prefix server"
+  }
+}

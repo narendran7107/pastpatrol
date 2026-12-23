@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #f6fbf7;
+    color: #092418;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .pp-card {
+    @apply bg-white rounded-2xl border border-forest-100 shadow-card transition-all duration-200;
+  }
+
+  .pp-card-hover {
+    @apply pp-card hover:shadow-card-hover hover:border-forest-200 hover:-translate-y-0.5;
+  }
+
+  .pp-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest-800 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-forest-700 hover:shadow-glow active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:shadow-none;
+  }
+
+  .pp-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest-50 px-5 py-2.5 text-sm font-semibold text-forest-800 border border-forest-200 transition-all duration-200 hover:bg-forest-100 hover:border-forest-300 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .pp-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-forest-800 transition-colors hover:bg-forest-50;
+  }
+
+  .pp-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-2 text-sm font-semibold text-white transition-all hover:bg-red-700 active:scale-[0.98];
+  }
+
+  .pp-input {
+    @apply w-full rounded-xl border border-forest-200 bg-white px-4 py-2.5 text-sm text-forest-950 placeholder:text-slate-400 outline-none transition-all focus:border-forest-500 focus:ring-4 focus:ring-forest-100;
+  }
+
+  .pp-label {
+    @apply block text-xs font-semibold uppercase tracking-wide text-forest-800/80 mb-1.5;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f9f4;
+}
+::-webkit-scrollbar-thumb {
+  background: #bbe5cc;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8ad1a9;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+}
